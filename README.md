@@ -45,5 +45,3 @@ This project can be further improved by adding:
 - **Deployment** on Streamlit Cloud or Hugging Face Spaces  
 
 ---
-
----
